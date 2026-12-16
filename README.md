@@ -4,6 +4,7 @@ This README is a comprehensive guide for "Kubernetes in One Shot." It contains c
 
 ---
 
+
 ## **Core Concepts**
 
 ### Monolithic vs Microservices, Kubernetes Architecture
